@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: 0;
+}
+.navBar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0px 60px 0px;
+}
+.navBar-logo {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 7%;
+  margin: 5px 0px 5px;
+  color: white;
+}
+.navBar-home {
+  color: #868686;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 7%;
+  margin: 5px 0px 5px;
+}
+.navBar-list {
+  color: #868686;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 7%;
+  margin: 5px 0px 5px;
+}
+.navBar-search {
+  border: 1px solid grey;
+  background-color: #374151;
+  border-radius: 15px;
+  height: 35px;
+  width: 230px;
+  color: #868686;
+  padding: 15px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 7%;
+}

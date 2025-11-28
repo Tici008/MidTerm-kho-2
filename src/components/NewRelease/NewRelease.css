@@ -1,0 +1,19 @@
+.newRelease-container {
+  margin: 25px 60px 0px;
+  width: 1170px;
+}
+.newRelease-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 7%;
+  size: 36px;
+  margin-bottom: 12px;
+  color: white;
+}
+.newRelease-movieBox {
+  display: flex;
+  width: inherit;
+  height: 305.87px;
+  justify-content: space-between;
+}
